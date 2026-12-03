@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 86" fill="none">
+<!-- One deliberately irregular ink line: the loose thread that unfolds. -->
+<g stroke="#285b61" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="2.5" d="M5 61C21 67 40 69 55 60C74 49 74 30 62 25C50 20 43 32 50 45C60 63 85 65 103 53C118 43 130 23 121 15C110 6 98 21 106 34C116 52 146 48 173 25"/>
+<path stroke-width="1.5" d="M163 24l11 0-3 11M12 44l-5-5M19 37l-2-7M27 34l3-6"/>
+<path stroke-width="1.1" opacity=".7" d="M8 65c21 5 36 3 48-4m60-11c15 4 32-1 46-11"/>
+</g></svg>
